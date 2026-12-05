@@ -1,8 +1,9 @@
-**Submission Header:** Problem 5 – Autonomous Portfolio Management System  
-**Candidate Name:** Sidhant Kumar 
-**Institution & Roll Identifier:** VIT Bhopal University- 23BAI10858 
-**GitHub Repository Link:** https://github.com/sidhantmkumar/yubi-challenge-portfolio-management 
-**Target Commit Hash:** [Exact 7-to-40 character SHA]
+**Submission Header:** Problem 5 – Autonomous Portfolio Management System
+**Candidate Name:** Sidhant Kumar
+**Institution & Roll Identifier:** VIT Bhopal University- 23BAI10858
+**GitHub Repository Link:** https://github.com/sidhantmkumar/yubi-challenge-portfolio-management
+**Target Commit Hash:** 1e65cef
+
 
 ## 1. Problem Definition
 Continuous asset management across 50 distinct client accounts over a two-year (504 trading-day) horizon requires adapting portfolios to changing macro regimes while strictly respecting heterogeneous Investment Policy Statements (IPS). Clients differ in risk tier, credit floor, issuer/sector caps, illiquidity limits, duration ceilings, ESG/accreditation rules, and mid-horizon cash flows or mandate downgrades. Any unsuitable buy, cash overdraft, or concentration breach violates fiduciary compliance.
